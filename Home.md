@@ -1,13 +1,12 @@
 # Ecommerce Backend
-This is a learning project for me to dive deep into backend and .NET and apply it to a real world scenario, in this case a backend for an e-commerce backoffice.
+This is a learning project for me to dive deep into backend development and .NET, and apply it to a real-world scenario: in this case, a backend for an e-commerce backoffice.
 
 ## Why this project
-I have been involved in E-Commerce since the beginning of my career, that's how I got in contact with tools such as Prestashop or WooCommerce and a lot of times I have thought to myself, "why is this so annoying" or "why does it work this way" or even "why is this so slow". So the thought of making my own backoffice has always been something I have thought about in my spare time, but now it has become a reality.
+I have been involved in e-commerce since the beginning of my career. That's how I came into contact with tools such as PrestaShop and WooCommerce, and a lot of times I have thought to myself, "why is this so annoying?", "why does it work this way?" or even "why is this so slow?". So making my own backoffice has always been something I have thought about in my spare time, and now it has become a reality.
 
-Of course I realize I won't be able to make something professional to the level that something like Prestashop works, and I won't be able to make something faster, or with more or better features, but the opportunity to make something practical and real is still there. And that's why I thought of making it myself.
+Of course, I realize I won't be able to make something as professional as PrestaShop, and I won't be able to make something faster, or with more or better features, but the opportunity to make something practical and real is still there. That's why I decided to build it myself.
 
-
-The technical work itself makes it a teaching project, to make myself go beyond the plain REST API development I have tried now in .Net, I want to do things like the pros and evolve and hopefully get some real understanding of how stuff works. 
+The technical work itself makes it a teaching project. I want to go beyond the plain REST API development I have done so far in .NET, do things like the pros, evolve, and hopefully gain a real understanding of how things work.
 
 ## Tech Stack
  - .NET
@@ -15,6 +14,6 @@ The technical work itself makes it a teaching project, to make myself go beyond 
  - Redis
 
 ## Current Status
-The current most up to date status is me working on the Auth. The routes for getting `Products`, `Categories`, `VatRate` and `Users` are already done, now its time to work on the login system for the system admins that handle the actual products and will be able to edit them. 
+Right now I'm working on auth. The routes for getting `Products`, `Categories`, `VatRate` and `Users` are already done, so now it's time to work on the login system for the system admins who handle the actual products and will be able to edit them.
 
-The products is something that needs to load and write to fast, thats why a Redis cache was a obvious choice. I wanted it to feel snappy, and learn about caching and manually invalidating that cache as stuff gets written. I tried making benchmarks of it, but its hard to get proper data due to database warmup times. But the most noticable read was 62ms to 2ms. 
+Products need to be read and written fast, which is why a Redis cache was an obvious choice. I wanted it to feel snappy, and to learn about caching and manually invalidating the cache as data gets written. I tried benchmarking it, but it's hard to get proper data due to database warm-up times. The most noticeable improvement was a read going from 62ms to 2ms.
